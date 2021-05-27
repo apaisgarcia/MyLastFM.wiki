@@ -48,4 +48,4 @@ CONSULTAS REALIZADAS
 
 ![imagen](https://user-images.githubusercontent.com/71660964/119856080-bd3adc80-bf12-11eb-8ef3-81af303a2c46.png)
 
-XMLHTPREQUEST      GET     XML ARTIS.GETTOPTRACKS
+XMLHTPREQUEST         GET       XML          ARTIS.GETTOPTRACKS
